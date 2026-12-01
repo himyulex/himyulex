@@ -1,42 +1,35 @@
-# Hi, I'm Yule ✌️
+# Hi, I'm himyulex
 
-Python developer based in Nigeria. I build small, practical tools — scripts that
-take a dull, repetitive job and turn it into one command.
+Python developer based in Nigeria. I build small, practical tools and I'm
+working towards code-review and AI-training work.
 
-I work AI-assisted: I drive coding assistants hard, then read, review and debug
-everything they produce before it ships. That means I spend my time on design,
-correctness and edge cases rather than typing boilerplate, and I'm honest about
-which part of a project was mine.
+I use AI coding assistants as part of my workflow, then read, run and debug
+what they produce before I publish it.
 
 ---
 
-### What I'm building
+### What I've built
 
-**[news-image-20261124](https://github.com/himyulex/news-image-20261124)** — a Python
-script that pulls a day's world headlines and renders them into a single dense,
-high-contrast editorial image. 35+ dated stories across 9 regions, produced from
-one `python3 main.py`.
+**[news-image-20261124](https://github.com/himyulex/news-image-20261124)** - a Python
+script that renders a dense, newspaper-style "world in one day" summary into a
+single 1600x900 PNG: 35 dated stories across 9 regions, colour-coded columns,
+automatic text wrapping and font fallback. Built with Pillow.
 
 ```bash
 git clone https://github.com/himyulex/news-image-20261124
-cd news-image-20261124 && python3 main.py   # writes output/entry.png
+cd news-image-20261124 && python3 main.py
 ```
 
-### Tools I reach for
+### Tools
 
-`Python` · `Git` · `GitHub Actions` · `Linux` · `Pillow` · `requests`
-· AI coding assistants (Claude, Cursor)
+`Python` · `Pillow` · `Git` · `GitHub`
 
 ### Currently learning
 
-Testing and CI for small Python projects, and the security side of code review —
-reading code to find where it breaks, not just where it works.
+Testing and CI for small Python projects, and reading code to find where it
+breaks, not just where it works.
 
 ### Get in touch
 
 Open to freelance work and AI-training / code-review engagements.
-The fastest way to reach me is a GitHub issue on any of my repos.
-
----
-
-<sub>This profile is a living document — I update it as I ship.</sub>
+Reach me by opening an issue on any of my repos.
